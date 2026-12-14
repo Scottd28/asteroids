@@ -1,7 +1,5 @@
  <div align="center">
 
-<img src="assets/gameplay_1.png" alt="Asteroids gameplay" width="500">
-
 # Asteroids
 
 **A Java recreation of the classic 2D arcade game.**
@@ -30,9 +28,8 @@ A recreation of the classic *Asteroids* arcade game, built in Java using `java.a
 
 <div align="center">
 
-<img src="assets/gameplay_1.png" alt="Asteroids gameplay" width="80%">
-
-<img src="assets/gameplay_2.png" alt="Asteroids collision detection" width="80%">
+<img width="1610" height="1150" alt="image" src="https://github.com/user-attachments/assets/059b67f5-8e8b-4d00-b964-8e96b1eb29dc" />
+<img width="1576" height="1200" alt="image" src="https://github.com/user-attachments/assets/a5edaa46-1b8f-49c8-9752-eaf6c0f69fb7" />
 
 </div>
 
@@ -71,16 +68,13 @@ java Asteroids
 | `Point` | Coordinate and geometric transformations |
 
 ---
+### Contributors
 
-## Contributor
+<a href="https://github.com/Scottd28/ChatRoom/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Scottd28/ChatRoom" alt="Contributors" />
+</a>
 
-<div align="center">
-
-<img src="assets/profile-circle.png" alt="Scott Ruiz" width="110">
-
-**Scott Ruiz**
-
-</div>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Acknowledgments
 
