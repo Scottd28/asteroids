@@ -9,8 +9,6 @@
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
 [![AWT](https://img.shields.io/badge/Graphics-Java_AWT-blue?style=flat-square)](https://docs.oracle.com/javase/)
 
-[View Repository](https://github.com/Scottd28/asteroids) · [Developer](https://github.com/Scottd28)
-
 </div>
 
 ---
@@ -43,8 +41,10 @@ A recreation of the classic *Asteroids* arcade game, built in Java using `java.a
 | Key | Action |
 |---|---|
 | `↑` | Thrust forward |
+| `↓` | Move backward |
 | `←` | Rotate counter-clockwise |
 | `→` | Rotate clockwise |
+| `Space` | Shoot |
 
 ## Run Locally
 
@@ -74,7 +74,13 @@ java Asteroids
 
 ## Contributor
 
-**Scott Ruiz** · [GitHub](https://github.com/Scottd28)
+<div align="center">
+
+<img src="assets/profile-circle.png" alt="Scott Ruiz" width="110">
+
+**Scott Ruiz**
+
+</div>
 
 ## Acknowledgments
 
